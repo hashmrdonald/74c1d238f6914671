@@ -1,0 +1,83 @@
+[Script Info]
+Title: English (US)
+Original Script: kadokawapictures  [http://www.crunchyroll.com/user/kadokawapictures]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: sign_Arial,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ArialBlack,Arial Black,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_CourierNew,Courier New,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_ComicSansMS,Comic Sans MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Georgia,Georgia,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Impact,Impact,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TimesNewRoman,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_TrebuchetMS,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+Style: sign_Verdana,Verdana,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,0030,0030,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(275,106,385,112)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H2015E6&}Episode 10
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(275,112,385,118)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H2E30EA&}Episode 10
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(275,118,385,124)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H3B4AEE&}Episode 10
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(275,124,385,130)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H4865F1&}Episode 10
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(275,130,385,136)\pos(328,128.4)\fs23\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\c&H5680F5&}Episode 10
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(136,231,499,237)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H2015E6&}The Red Ranger and the Mask of Pain
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(136,237,499,243)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H2E30EA&}The Red Ranger and the Mask of Pain
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(136,243,499,249)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H3B4AEE&}The Red Ranger and the Mask of Pain
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(136,249,499,255)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H4865F1&}The Red Ranger and the Mask of Pain
+Dialogue: 0,0:02:40.93,0:02:45.02,sign_ArialBlack,Eptitle,0000,0000,0000,,{\clip(136,255,499,261)\pos(315,230)\an8\fs24\3c&HB8CAFE&\bord1.5\fad(481,482)\i1\fsp.1\c&H5680F5&}The Red Ranger and the Mask of Pain
+Dialogue: 0,0:03:27.79,0:03:33.65,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H84D1FF&\3c&H8E9AA6&\shad0\blur1\bord3\fad(600,1)\an8\fs30\shad2\4c&H11364B&\pos(320,203)}Azir's Father, Belga
+Dialogue: 0,0:04:03.64,0:04:07.27,sign_TimesNewRoman,Sign,0000,0000,0000,,{\c&H99FFC1&\3c&H8E9AA6&\shad0\blur1\bord3\fs15\fad(600,1)\fs30\shad2\4c&H003D0F&\pos(320,223.556)}Raniya's father, Ravan
+Dialogue: 0,0:07:02.63,0:07:05.09,sign_Verdana,Sign,0000,0000,0000,,{\fad(773,1)\an8\c&HC834C9&\shad0\fsp6\bord2}Crocodile Relief
+Dialogue: 0,0:08:06.97,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\3c&H00106F&\shad0\fs8\fad(195,1)\frz82.41\pos(223.445,114.556)}Bond Merger!!
+Dialogue: 0,0:08:06.97,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an7\bord2\shad0\fs8\fad(1309,1)\pos(270,28)}Combined height: 50 meters\NCombined weight: 5000 tons\NSpeed: 550 km/h\NOutput: 10,000,000 hp
+Dialogue: 0,0:08:09.00,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an8\shad0\3c&H66DC73&\pos(329.778,160.444)\fs15\fad(322,1)}Unikong
+Dialogue: 0,0:08:09.00,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an8\shad0\3c&HFFFFFF&\fs15\c&HF1B864&\fad(322,1)\pos(544,164.889)}Trustorm
+Dialogue: 0,0:08:09.00,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an8\shad0\3c&HFFFFFF&\fs15\c&H7DA1D4&\fad(322,1)\pos(432,301.778)}P{*\c&H79ACD9&}r{*\c&H76B8DE&}o{*\c&H72C3E4&}m{*\c&H6FCFE9&}i{\c&H6BDAEE&}s{*\c&H6ED0EE&}r{*\c&H70C5EE&}i{*\c&H73BBEE&}k{*\c&H75B0EE&}e{\c&H78A6EE&}r
+Dialogue: 0,0:08:09.00,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an8\shad0\3c&HFFFFFF&\fs15\c&HB23ECC&\fad(322,1)\pos(539.556,299.111)}Lovemariner
+Dialogue: 0,0:08:09.09,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\an8\shad0\3c&HFFFFFF&\fs15\pos(439.111,163.111)\c&H7652CF&\fad(322,1)}Frien-D
+Dialogue: 0,0:08:09.09,0:08:11.97,sign_Verdana,Eyecatch1,0000,0000,0000,,{\i1\shad0\3c&HFFFFFF&\c&H74EDFB&\fad(270,1)\fsp0\an8\pos(291.778,311.111)\fad(780,1)}M{*\c&H84E9BC&}a{\c&H94E57D&}x{*\c&HACCA78&}i{*\c&HC3AE74&}m{*\c&HDA9270&}u{\c&HF2776B&}m{*\c&H9264AA&}\N{\c&H3352E8&}K{*\c&H357DCF&}i{*\c&H36A8B6&}z{*\c&H38D49D&}u{\c&H3AFF84&}n{*\c&H5DF47B&}a {\c&HA2DF68&}K{*\c&H9AB975&}a{*\c&H919283&}i{*\c&H896C90&}s{*\c&H80459E&}e{\c&H781FAB&}r
+Dialogue: 0,0:08:14.01,0:08:16.98,sign_Verdana,Eyecatch2 Left,0000,0000,0000,,{\shad0\3c&H00C099&\fs8\fad(1151,1)\blur2\c&H09F8E3&\an1\4c&H07EDCC&\pos(287.334,248.556)}Transformed: Raniya\NKicking Power: 38 t\NHeight: 170cm\NJumping ability: 25m\NWeight: 50 kg\NSpeed: 100 m in 4.2s\NPunching power: 8.2t\NSpecial Attack: Spirit Coffin
+Dialogue: 0,0:08:14.01,0:08:16.98,sign_Verdana,Eyecatch2 Right,0000,0000,0000,,{\shad0\3c&H0772A6&\fs8\fad(1151,1)\blur2\c&H09F8E3&\an1\4c&H07EDCC&\pos(286.445,323.223)}Transformed: Azir\NKicking Power: 50t\NHeight: 190cm\NJumping ability:  30m\NWeight: 80kg\NSpeed: 100m in 3.5s\NPunching power: 15.5t\NSpecial Attack: Spirit Coffin
+Dialogue: 0,0:08:14.93,0:08:16.98,sign_Verdana,Eyecatch2 Titles,0000,0000,0000,,{\shad0\3c&H2AAC72&\fs15\fad(309,1)\blur2\fsp3\pos(188.555,176.222)}Amen Sphinx Relief
+Dialogue: 0,0:08:14.93,0:08:16.98,sign_Verdana,Eyecatch2 Titles,0000,0000,0000,,{\shad0\3c&HBB00A9&\fs15\fad(309,1)\blur2\fsp3\pos(507.667,178)}Amen Sphinx Relief
+Dialogue: 0,0:11:46.48,0:11:50.98,sign_ComicSansMS,Sign,0000,0000,0000,,{\an8\c&H3A3836&\3c&HCBCBCB&\shad0\move(401.778,20.222,414,24.667,17,4480)}Ohhhhhh
+Dialogue: 0,0:11:46.48,0:11:50.98,sign_ComicSansMS,Sign,0000,0000,0000,,{\an8\c&H3A3836&\3c&HCBCBCB&\shad0\move(348.778,83.222,370.667,82.333,17,4480)}dash
+Dialogue: 0,0:11:46.48,0:11:50.98,sign_ComicSansMS,Sign,0000,0000,0000,,{\an8\c&H3A3836&\3c&HCBCBCB&\shad0\move(524.667,92.889,540.444,98.222,17,4480)}dash
+Dialogue: 0,0:11:48.02,0:11:49.48,sign_ArialBlack,Sign,0000,0000,0000,,{\c&H00B3D6&\shad0\fs25\pos(469.111,292.889)}Body covered in sand
+Dialogue: 0,0:11:49.48,0:11:51.00,sign_ArialBlack,Sign,0000,0000,0000,,{\c&H0000F8&\shad0\fs25\pos(470.286,298.286)}CAN'T MOVE
+Dialogue: 0,0:12:31.71,0:12:36.50,sign_Verdana,Sign,0000,0000,0000,,{\fad(773,1)\an8\c&HA800FF&\shad0\fsp6\bord2\pos(322.857,246.857)}Pharaoh Relief
+Dialogue: 0,0:20:25.30,0:20:29.27,sign_ArialBlack,Sign,0000,0000,0000,,{\move(645,290,-500,290)\an1\shad0\fs40\fsp2}Yetea {\c&H010101&\3c&HFCFCFC&}= {\c&H00FFFF&\3c&H01182C&}Yellow Teacher
+Dialogue: 0,0:22:03.47,0:22:03.82,sign_Arial,,0000,0000,0000,,{\an1\fs8\shad0\bord0\move(355,10,355,20)}Shuji Kataoka
+Dialogue: 0,0:22:03.47,0:22:03.82,sign_Arial,,0000,0000,0000,,{\an1\fs8\shad0\bord0\move(355,35,355,45)}Aizawa Tsukasa
+Dialogue: 0,0:22:03.47,0:22:03.82,sign_Arial,,0000,0000,0000,,{\an1\fs8\shad0\bord0\move(355,65,355,75)}Nikaido Tenri
+Dialogue: 0,0:22:03.47,0:22:03.82,sign_Arial,,0000,0000,0000,,{\an1\fs8\shad0\bord0\move(355,95,355,100)}Shindo Kiyohiro
+Dialogue: 0,0:22:34.87,0:22:46.89,sign_TimesNewRoman,,0000,0000,0000,,{\an9\c&H316E67&\bord3\shad0\pos(610,80)}CHEATERS GET SENT HOME
+Dialogue: 0,0:22:46.89,0:22:56.90,sign_ArialBlack,,0000,0000,0000,,{\an8\fs8\c&H414169&\3c&HECF2F1&\shad0\move(325,60,325,245,1,4605)\frz356.9}Attendance
+Dialogue: 0,0:23:37.44,0:23:39.94,sign_ArialBlack,,0000,0000,0000,,{\an1\pos(455,270)\fs22}To Be Continued
+
+ 
